@@ -1,0 +1,10 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    background: #FAF8CC;
+    font-family: sans-serif;
+    overflow: hidden;
+}
